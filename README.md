@@ -33,7 +33,7 @@ Designed for C-level stakeholders to get a quick pulse on business health.
 * Tracks overall KPIs: Total Sales, Total Profit, and Total Orders.
 * Displays time-series trends to identify seasonal peaks and overall growth.
 * *(Include your screenshot here in GitLab by uploading it to the repo)*:
-  `![Executive Dashboard](./Executive%20Dashboard.png)`
+  `![Executive Dashboard](catches/Executive%20Dashboard.png)`
 
 ### 2. Customer Analysis Dashboard
 Focuses on who is buying and where they are located.
@@ -41,7 +41,7 @@ Focuses on who is buying and where they are located.
 * Analyzes geographical profitability and sales distribution across regions.
 * Highlights top-performing customers for targeted marketing.
 * *(Include your screenshot here in GitLab by uploading it to the repo)*:
-  `![Customer Analysis Dashboard](./Customer%20Analysis%20Dashboard.png)`
+  `![Customer Analysis Dashboard](catches/Customer%20Analysis%20Dashboard.png)`
 
 ### 3. Product Performance Dashboard
 Drills down into inventory and catalog success.
@@ -49,7 +49,7 @@ Drills down into inventory and catalog success.
 * Identifies best-selling products and loss leaders.
 * Helps in inventory planning and promotional strategies.
 * *(Include your screenshot here in GitLab by uploading it to the repo)*:
-  `![Product Performance Dashboard](./Product%20performance%20Dashboard.png)`
+  `!![Product Performance Dashboard](catches/Product%20performance%20Dashboard.png)`
 
 ---
 
