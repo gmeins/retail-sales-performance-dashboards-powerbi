@@ -1,14 +1,14 @@
-# Retail Sales & Performance BI Dashboards 📊📈
+# Retail Sales & Performance BI Dashboards 
 
 This project is a comprehensive Business Intelligence solution built in **Power BI**. It transforms raw transactional data into interactive, executive-level dashboards. The project demonstrates full-stack BI capabilities, including ETL (Extract, Transform, Load) processes, relational data modeling (Star Schema), DAX calculations, and advanced data visualization.
 
-## 👤 Author
+##  Author
 * **Name:** German Eduardo Meins Aguila
 * **Student ID:** NF1028738
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ### Power BI & Visuals
 * **`Meins_German_Assn1.pbix`**: The core Power BI Desktop file containing the data model, DAX measures, and interactive reports.
@@ -26,7 +26,7 @@ The data model is built using a classic **Star Schema**, ensuring optimized quer
 
 ---
 
-## 🚀 Key Dashboards & Insights
+## Key Dashboards & Insights
 
 ### 1. Executive Dashboard
 Designed for C-level stakeholders to get a quick pulse on business health.
@@ -53,7 +53,7 @@ Drills down into inventory and catalog success.
 
 ---
 
-## 📋 Requirements & Setup
+## Requirements & Setup
 
 To view and interact with this project:
 
